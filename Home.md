@@ -4,11 +4,11 @@ A .NET personal toolkit for research and exploration. Uses RhinoCommon for geome
 ## [[Core | Core]]
 Core classes, utilities, and extension methods.
 
-## Lam
+## [[Lam| Lam]]
 Glulam-related objects, home of the base Glulam class, and associated things.
 
-## Fun
+## [[Fun| Fun]]
 Experimental, temporary, and tangential explorations.
 
-## Machine
+## [[Machine| Machine]]
 Toolpath generation, post-processing, etc.
