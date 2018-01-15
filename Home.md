@@ -1,7 +1,7 @@
 # tas
 A .NET personal toolkit for research and exploration. Uses RhinoCommon for geometric types and provides an interface through Grasshopper components.
 
-## Core
+## Core [[link | Core]]
 Core classes, utilities, and extension methods.
 
 ## Lam
