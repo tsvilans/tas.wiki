@@ -7,6 +7,8 @@ This section documents the Lam module. This module includes classes for modellin
 ***
 
 ## Creating Glulam objects from curves
+The type of Glulam object to be created is automatically inferred from the type of input guide curve. This prevents mis-matches between glulam types and input curves. A linear curve will produce a StraightGlulam object. A planar curve will produce a SingleCurvedGlulam object. A free-form curve will produce a DoubleCurvedGlulam object.
+
 ![Glulam from curve](https://github.com/tsvilans/tas/blob/master/doc/img/glulam_rhino_curve_type.png)
 
 ***
