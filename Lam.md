@@ -1,7 +1,7 @@
 This section documents the Lam module. This module includes classes for modelling glulam objects on top of standard RhinoCommon curve types. This section is a work-in-progress.
 
 ## Basics
-* [Sticks](https://github.com/tsvilans/tas/wiki/Lam/_edit#sticks)
+* [Sticks](https://github.com/tsvilans/tas/wiki/Lam/#sticks)
 
 ## Glulam
 * [Creating Glulam objects from curves](https://github.com/tsvilans/tas/wiki/Lam/#creating-glulam-objects-from-curves)
